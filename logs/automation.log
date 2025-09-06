@@ -1,0 +1,79 @@
+2025-09-07 00:00:31 INFO  Utils:112 - [TestNG] Running:
+  /Users/ashutosh.r/Desktop/eclipse-workspace/Selenium_webdriver/Opencartv121/final.xml
+
+2025-09-07 00:02:48 INFO  Utils:112 - [TestNG] Running:
+  /Users/ashutosh.r/Desktop/eclipse-workspace/Selenium_webdriver/Opencartv121/final.xml
+
+2025-09-07 00:02:54 INFO  TC_001_AccountRegistrationTest:18 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-07 00:02:54 INFO  TC_001_AccountRegistrationTest:24 - Clicked on MyAccount Link.. 
+2025-09-07 00:02:54 INFO  TC_001_AccountRegistrationTest:27 - Clicked on Register Link.. 
+2025-09-07 00:02:54 INFO  TC_001_AccountRegistrationTest:31 - Providing customer details...
+2025-09-07 00:02:55 INFO  TC_001_AccountRegistrationTest:45 - Validating expected message..
+2025-09-07 00:02:55 INFO  TC_001_AccountRegistrationTest:48 - Test passed
+2025-09-07 00:02:55 INFO  TC_001_AccountRegistrationTest:58 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-07 00:02:58 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest  ****
+2025-09-07 00:02:58 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2025-09-07 00:02:58 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2025-09-07 00:02:58 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2025-09-07 00:02:58 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2025-09-07 00:02:59 INFO  TC_002_LoginTest:47 - **** Finished TC_002_LoginTest  ****
+2025-09-07 00:03:46 INFO  Utils:112 - [TestNG] Running:
+  /Users/ashutosh.r/Desktop/eclipse-workspace/Selenium_webdriver/Opencartv121/grouping.xml
+
+2025-09-07 00:03:50 INFO  TC_001_AccountRegistrationTest:18 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-07 00:03:50 INFO  TC_001_AccountRegistrationTest:24 - Clicked on MyAccount Link.. 
+2025-09-07 00:03:51 INFO  TC_001_AccountRegistrationTest:27 - Clicked on Register Link.. 
+2025-09-07 00:03:51 INFO  TC_001_AccountRegistrationTest:31 - Providing customer details...
+2025-09-07 00:03:52 INFO  TC_001_AccountRegistrationTest:45 - Validating expected message..
+2025-09-07 00:03:52 INFO  TC_001_AccountRegistrationTest:48 - Test passed
+2025-09-07 00:03:52 INFO  TC_001_AccountRegistrationTest:58 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-07 00:03:54 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest  ****
+2025-09-07 00:03:54 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2025-09-07 00:03:54 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2025-09-07 00:03:54 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2025-09-07 00:03:54 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2025-09-07 00:03:55 INFO  TC_002_LoginTest:47 - **** Finished TC_002_LoginTest  ****
+2025-09-07 00:06:16 INFO  Utils:112 - [TestNG] Running:
+  /Users/ashutosh.r/Desktop/eclipse-workspace/Selenium_webdriver/Opencartv121/final.xml
+
+2025-09-07 00:06:20 INFO  TC_001_AccountRegistrationTest:18 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-07 00:06:20 INFO  TC_001_AccountRegistrationTest:24 - Clicked on MyAccount Link.. 
+2025-09-07 00:06:20 INFO  TC_001_AccountRegistrationTest:27 - Clicked on Register Link.. 
+2025-09-07 00:06:20 INFO  TC_001_AccountRegistrationTest:31 - Providing customer details...
+2025-09-07 00:06:21 INFO  TC_001_AccountRegistrationTest:45 - Validating expected message..
+2025-09-07 00:06:21 INFO  TC_001_AccountRegistrationTest:48 - Test passed
+2025-09-07 00:06:21 INFO  TC_001_AccountRegistrationTest:58 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-07 00:06:24 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest  ****
+2025-09-07 00:06:24 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2025-09-07 00:06:25 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2025-09-07 00:06:25 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2025-09-07 00:06:25 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2025-09-07 00:07:47 INFO  Utils:112 - [TestNG] Running:
+  /Users/ashutosh.r/Desktop/eclipse-workspace/Selenium_webdriver/Opencartv121/test-output/testng-failed.xml
+
+2025-09-07 00:07:50 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest  ****
+2025-09-07 00:07:51 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2025-09-07 00:07:51 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2025-09-07 00:07:51 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2025-09-07 00:07:51 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2025-09-07 00:07:52 INFO  TC_002_LoginTest:47 - **** Finished TC_002_LoginTest  ****
+2025-09-07 02:28:03 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-09-07 02:28:13 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-09-07 02:28:16 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-09-07 02:28:17 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-09-07 02:28:28 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-09-07 02:28:28 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-09-07 02:28:30 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-09-07 02:29:12 INFO  TC_001_AccountRegistrationTest:18 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-07 02:29:12 INFO  TC_001_AccountRegistrationTest:24 - Clicked on MyAccount Link.. 
+2025-09-07 02:29:13 INFO  TC_001_AccountRegistrationTest:27 - Clicked on Register Link.. 
+2025-09-07 02:29:13 INFO  TC_001_AccountRegistrationTest:31 - Providing customer details...
+2025-09-07 02:29:14 INFO  TC_001_AccountRegistrationTest:45 - Validating expected message..
+2025-09-07 02:29:14 INFO  TC_001_AccountRegistrationTest:48 - Test passed
+2025-09-07 02:29:14 INFO  TC_001_AccountRegistrationTest:58 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-07 02:29:16 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest  ****
+2025-09-07 02:29:16 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2025-09-07 02:29:17 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2025-09-07 02:29:17 INFO  TC_002_LoginTest:29 - Entering valid email and password..
+2025-09-07 02:29:17 INFO  TC_002_LoginTest:33 - clicked on ligin button..
+2025-09-07 02:29:18 INFO  TC_002_LoginTest:47 - **** Finished TC_002_LoginTest  ****
